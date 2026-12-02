@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @TheGroshin
 - 👀 I’m interested in learning to code to switch careers.
-- 🌱 I’m currently learning full stack web development, and python right after that.
+- 🌱 I’m currently learning Python.
 - 💞️ I’m looking to collaborate on any beginner frienly projects that will help me learn further and enforce good coding habits.
 - 📫 How to reach me Discord: groshin
 - 😄 Pronouns: He/Him
